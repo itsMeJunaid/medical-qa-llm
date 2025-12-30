@@ -1,0 +1,58 @@
+# =========================
+# Core ML & LLM
+# =========================
+torch
+transformers
+accelerate
+datasets
+sentencepiece
+tokenizers
+
+# =========================
+# Quantization & Fine-Tuning
+# =========================
+bitsandbytes
+peft
+trl
+
+# =========================
+# RAG & Embeddings
+# =========================
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+
+# =========================
+# PDF Ingestion
+# =========================
+pypdf
+
+# =========================
+# API Backend
+# =========================
+fastapi
+uvicorn
+pydantic
+
+# =========================
+# Frontend UI
+# =========================
+gradio
+requests
+
+# =========================
+# Safety & Utilities
+# =========================
+pyyaml
+regex
+tqdm
+numpy
+scikit-learn
+
+# =========================
+# Optional (Evaluation / Dev)
+# =========================
+evaluate
+rouge-score
+markdown
